@@ -1,0 +1,46 @@
+body {
+    background-color: black;
+    color: white;
+}
+h1 {
+    text-align: center;
+}
+p {
+    font-size: 20px;
+}
+
+img {
+    border: 3px solid white;
+}
+.image-setup {
+    text-align: center;
+    border-radius: 10px;
+}
+
+nav {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px;
+    margin: 10px;
+    
+}
+
+nav a:hover {
+    margin: 10px;
+    color: white;
+    text-decoration: none;
+
+}
+
+a { 
+    color: cyan;
+}
+
+table { 
+    margin: auto;
+}
+.meu-canal {
+    text-align: center;
+}
